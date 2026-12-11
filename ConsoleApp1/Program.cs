@@ -5,7 +5,7 @@ HttpClient client = new();
 
 client.BaseAddress = new Uri("https://swapi.py4e.com/api/");
 int i = 1;
-HttpResponseMessage result = client.GetAsync($"people/{i}").Result;
+HttpResponseMessage result = client.GetAsync($"people/{i}/").Result;
 
 string json = result.Content.ReadAsStringAsync().Result;
 
